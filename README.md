@@ -24,7 +24,7 @@ An interactive web-based tool to visualize Data Structures and Algorithms.
 - JavaScript
 
 ## 🌐 Live Demo
-https://your-username.github.io/dsa-visualizer/
+https://ritik245.github.io/dsa-visualizer/
 
 ## 📌 How to Run
 1. Clone the repository
