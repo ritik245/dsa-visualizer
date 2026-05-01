@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DSA Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>DSA Visualizer</h1>
+
+<label>Speed:</label>
+<input type="range" id="speedSlider" min="10" max="200" value="50">
+
+<div id="info">
+    <h3>Algorithm Info</h3>
+    <p id="algoName"></p>
+    <p id="timeComplexity"></p>
+</div>
+
+<h2>Sorting</h2>
+<div id="array"></div>
+
+<button onclick="generateArray()">Generate</button>
+<button onclick="bubbleSort()">Bubble</button>
+<button onclick="mergeSortStart()">Merge</button>
+<button onclick="quickSortStart()">Quick</button>
+
+<h2>Graph</h2>
+<div id="grid"></div>
+
+<button onclick="createGrid()">Grid</button>
+<button onclick="runBFS()">BFS</button>
+<button onclick="runDFS()">DFS</button>
+<button onclick="runDijkstra()">Dijkstra</button>
+
+<h3>Controls</h3>
+<button onclick="pauseExecution()">Pause</button>
+<button onclick="resumeExecution()">Resume</button>
+<button onclick="stopExecution()">Stop</button>
+
+<script src="script.js"></script>
+</body>
+</html>
